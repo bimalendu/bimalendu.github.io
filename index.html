@@ -1,51 +1,487 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bimalendu's Resume</title>
-    <style>
-      /* Reset margins and hide global scrollbars */
-      html,
-      body {
-        margin: 0;
-        padding: 0;
-        width: 100%;
-        height: 100%;
-        overflow: hidden;
-        background-color: #000000; /* Dark background prevents a white flash while loading */
-      }
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bimalendu Behera | Backend, Full Stack and AI Engineer</title>
+  <meta name="claude:search" content="A one-page developer portfolio for a backend, full stack and AI engineer. Visitors read proof-of-work rows, an experience timeline, grouped skills and side projects including WordPress plugins. Navy hero with a bold condensed headline and a metro map where three coloured lines meet. Similar to a personal resume site.">
+  <meta name="description" content="Bimalendu Behera is a backend engineer with 10+ years of experience in PHP/Laravel, Python, Node.js and AWS, building scalable systems and bringing AI workflows into how software is made. Based in Bhubaneswar, India, open to remote roles.">
+  <meta name="author" content="Bimalendu Behera">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Bimalendu Behera | Backend, Full Stack and AI Engineer">
+  <meta property="og:description" content="10+ years building scalable backends with Laravel, Python, Node.js, RabbitMQ and AWS, plus AI-assisted engineering with Claude Code and Codex.">
+  <meta name="theme-color" content="#0d1b2e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* Apply a saved theme before paint, so the page doesn't flash. */
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bimalendu Behera",
+    "jobTitle": "Backend Developer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Bhubaneswar", "addressRegion": "Odisha", "addressCountry": "IN" },
+    "alumniOf": "Biju Patnaik University of Technology",
+    "sameAs": ["https://github.com/bimalendu"],
+    "knowsAbout": ["PHP", "Laravel", "Python", "FastAPI", "Django", "Node.js", "Nest.js", "React", "TypeScript", "AWS", "Docker", "RabbitMQ", "Keycloak", "PostgreSQL", "MongoDB", "Claude Code", "Ollama"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
 
-      /* Container ensures iOS Safari forces the iframe to respect viewport bounds */
-      .iframe-wrapper {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        overflow: hidden;
-        -webkit-overflow-scrolling: touch; /* Smooth momentum scrolling for older iOS */
-      }
-
-      /* The iframe itself stretching to fill the container */
-      .iframe-wrapper iframe {
-        width: 100%;
-        height: 100%;
-        border: none;
-        display: block;
-      }
-    </style>
-  </head>
-  <body>
-    <div class="iframe-wrapper">
-      <iframe
-        src="https://docs.google.com/document/d/e/2PACX-1vQww_r5bdEE9qVRW2NFExQ2oBC3wJVVxa3CvpYfgSfWvpGqHgkJhMLNY4jWFI9rp29Ph5RCw0VAny_O/pub"
-        allow="fullscreen"
-        allowfullscreen="true"
-        webkitallowfullscreen="true"
-        mozallowfullscreen="true"
-      >
-      </iframe>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Bimalendu Behera, back to top">
+        <span class="roundel" aria-hidden="true">BB</span>
+        <span class="brand-name">Bimalendu Behera</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul id="nav-links" class="links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#roles">Roles</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#hire">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button class="icon-btn" id="theme" type="button" aria-label="Switch between light and dark theme">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+        </button>
+        <button class="icon-btn menu" id="menu" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
     </div>
-  </body>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Bimalendu Behera, Backend Developer with 10+ years of experience</p>
+          <h1>I build backends that scale, and bring AI into how they're built.</h1>
+          <p class="lede">From code reviews and technical debt to containers, queues and AWS, I turn legacy and greenfield projects into clean, resilient systems that serve the business.</p>
+          <div class="actions">
+            <a class="btn primary" href="#work">See the work</a>
+            <a class="btn outline" href="#hire">For recruiters</a>
+          </div>
+          <p class="open">Open to: <a href="#role-backend">Backend Engineer</a>, <a href="#role-fullstack">Full Stack Engineer</a> or <a href="#role-ai">AI Engineer</a>.</p>
+          <p class="where">Bhubaneswar, India, open to remote work. Find me on <a href="https://www.linkedin.com/in/bimalendu-behera-a83b073a7/" rel="noopener">LinkedIn</a>, <a href="https://github.com/bimalendu" rel="noopener">GitHub</a> or <a href="#hire">by email</a>.</p>
+        </div>
+        <figure class="map-frame">
+          <div class="fig" id="map" role="img" aria-label="A metro map: the Backend line (Laravel, RabbitMQ, Keycloak, AWS), the Full stack line (React, Node.js, WebRTC, TypeScript) and the AI line (Claude Code, Codex, Ollama, FastAPI) meet at one interchange."></div>
+          <figcaption class="legend">
+            <span><i class="sw blue"></i>Backend</span>
+            <span><i class="sw red"></i>Full stack</span>
+            <span><i class="sw amber"></i>AI</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- FIGURES -->
+    <section class="figures" aria-label="At a glance">
+      <div class="wrap">
+        <p class="big-sentence"><b>10+</b> years building for the web. <b>5</b> stacks shipped. <b>15</b> AWS services used hands-on. <b>6</b> AI-assisted projects live.</p>
+        <p class="note">The five stacks: FARM, MERN, PERN, LAMP and LEMP.</p>
+      </div>
+    </section>
+
+    <!-- PROOF OF WORK -->
+    <section id="work" class="section">
+      <div class="wrap">
+        <div class="head">
+          <h2>Proof of work</h2>
+          <a class="more" href="#experience">Full experience</a>
+        </div>
+        <p class="intro">Systems I designed or built inside production teams.</p>
+        <ol class="rows">
+          <li class="row">
+            <p class="metric"><strong>New product</strong><span>an in-house tool that became a product offering</span></p>
+            <div class="row-body">
+              <h3>Content Packager to Content Manager</h3>
+              <p>Built and refined a greenfield system for distributing software to vessels on a subscription basis, with Podman containers, RabbitMQ queues and a dead-letter queue, kept to SOLID and Clean Architecture in PHP/Laravel.</p>
+              <ul class="tags"><li>Laravel</li><li>RabbitMQ</li><li>DLQ</li><li>Podman</li><li>Clean Architecture</li></ul>
+            </div>
+            <p class="row-side">Ocean Technologies Group<br>2024–2026</p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>SSO</strong><span>for organisations, load tested with real metrics</span></p>
+            <div class="row-body">
+              <h3>Organisational OAuth proof of concept</h3>
+              <p>Single sign-on for organisations with Keycloak and Nest.js, load tested with Prometheus, Grafana and Python scripts.</p>
+              <ul class="tags"><li>Keycloak</li><li>Nest.js</li><li>OAuth</li><li>Prometheus</li><li>Grafana</li><li>Python</li></ul>
+            </div>
+            <p class="row-side">Ocean Technologies Group<br>2024–2026</p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>EC2</strong><span>Django apps deployed behind Gunicorn and Nginx</span></p>
+            <div class="row-body">
+              <h3>Proofs of concept and AWS deployments</h3>
+              <p>Built proofs of concept in React, PHP, Python, Streamlit and Laravel, including "Who Wants to Be a Mariner" and Keycloak integrations, and deployed Django web apps on AWS EC2.</p>
+              <ul class="tags"><li>Django</li><li>AWS EC2</li><li>Streamlit</li><li>React</li><li>Laravel</li></ul>
+            </div>
+            <p class="row-side">Gravitones<br>2023–2024</p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>IMAP</strong><span>a Gmail-style client that replaced Horde</span></p>
+            <div class="row-body">
+              <h3>Cranberry Mail</h3>
+              <p>A Gmail-style email client built with React, Laravel and IMAP to replace the standard Horde client.</p>
+              <ul class="tags"><li>React</li><li>Laravel</li><li>IMAP</li></ul>
+            </div>
+            <p class="row-side">Nettantra Technologies<br>2019–2020</p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>Real time</strong><span>a virtual classroom built from scratch</span></p>
+            <div class="row-body">
+              <h3>Virtual classroom</h3>
+              <p>A real-time virtual classroom with Node.js, WebRTC and Socket.IO.</p>
+              <ul class="tags"><li>Node.js</li><li>WebRTC</li><li>Socket.IO</li></ul>
+            </div>
+            <p class="row-side">Maastrix Solutions<br>2017–2018</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ROLES -->
+    <section id="roles" class="section tint">
+      <div class="wrap">
+        <h2>Three roles, one engineer</h2>
+        <p class="intro">What I'd bring to your team, and the work that shows it.</p>
+        <div class="roles">
+          <article class="role" id="role-backend">
+            <p class="line-tag"><i class="sw blue"></i>Backend line</p>
+            <h3>Backend Engineer</h3>
+            <ul>
+              <li>Queues, dead-letter queues and containers in a greenfield Laravel system that became a product.</li>
+              <li>SSO with Keycloak and Nest.js, load tested with Prometheus and Grafana.</li>
+              <li>AWS hands-on: EC2, ECS, EKS, Fargate, Lambda, RDS, DynamoDB, SQS, SNS, Kinesis and more.</li>
+              <li>Leads stakeholders through architecture decisions, distributed messaging and security refactoring.</li>
+            </ul>
+          </article>
+          <article class="role" id="role-fullstack">
+            <p class="line-tag"><i class="sw red"></i>Full stack line</p>
+            <h3>Full Stack Engineer</h3>
+            <ul>
+              <li>Cranberry Mail: React on the front, Laravel and IMAP behind it.</li>
+              <li>A real-time virtual classroom with Node.js, WebRTC and Socket.IO.</li>
+              <li>React, Angular, TypeScript and Vite on the front end, with Playwright for testing.</li>
+              <li>Shipped on FARM, MERN, PERN, LAMP and LEMP.</li>
+            </ul>
+          </article>
+          <article class="role" id="role-ai">
+            <p class="line-tag"><i class="sw amber"></i>AI line</p>
+            <h3>AI Engineer</h3>
+            <ul>
+              <li>Introduces AI workflows to improve the user experience of existing and new apps.</li>
+              <li>Works daily with Claude Code, Codex and the Orca agent development environment.</li>
+              <li>Runs local models with Ollama, and builds with Python, FastAPI and Streamlit.</li>
+              <li>Six AI-assisted projects live, plus courses in Claude Code, machine learning and data science.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <p class="intro">Every stop on the line, most recent first.</p>
+        <ol class="timeline">
+          <li class="stop">
+            <p class="when">Jul 2024 – Jan 2026</p>
+            <div>
+              <h3>Backend Developer <span>· Ocean Technologies Group · Remote</span></h3>
+              <ul>
+                <li>Built and refined a greenfield content delivery system (Content Packager to Content Manager) with Podman, RabbitMQ and a DLQ, to SOLID and Clean Architecture in Laravel. It became a new product offering.</li>
+                <li>Developed an organisational OAuth (SSO) proof of concept with Keycloak and Nest.js, load tested with Prometheus, Grafana and Python.</li>
+                <li>Maintained Marlins, an English language assessment platform for seafarers, in PHP 7.4, closing Jira tickets with customer success and cross-functional teams in weekly sprints.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stop">
+            <p class="when">Feb 2023 – Jun 2024</p>
+            <div>
+              <h3>Senior Software Engineer <span>· Gravitones · Hybrid, Bhubaneswar</span></h3>
+              <ul>
+                <li>Created proofs of concept in React, PHP, Python, Streamlit and Laravel, including "Who Wants to Be a Mariner" and Keycloak integrations.</li>
+                <li>Deployed Django web applications on AWS EC2 with Gunicorn and Nginx.</li>
+                <li>Ran the technical interview process for new candidates.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stop">
+            <p class="when">Jul 2021 – Oct 2021</p>
+            <div>
+              <h3>Deputy Manager <span>· Cozentus · On-site, Bhubaneswar</span></h3>
+              <ul>
+                <li>Full stack Laravel developer on a logistics project for BDP International.</li>
+                <li>Ran technical interviews and helped grow the team.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stop">
+            <p class="when">Jul 2020 – Feb 2021</p>
+            <div>
+              <h3>Senior Developer <span>· Muvi.com · Remote</span></h3>
+              <ul>
+                <li>Delivered UI enhancements in WordPress, custom payment gateway logic and smoother SaaS workflows through the pandemic.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stop">
+            <p class="when">Dec 2019 – Jun 2020</p>
+            <div>
+              <h3>Senior Software Developer <span>· Nettantra Technologies · On-site, Bhubaneswar</span></h3>
+              <ul>
+                <li>Developed Cranberry Mail, a Gmail-style client in React, Laravel and IMAP, replacing the Horde email client.</li>
+                <li>Maintained the high-traffic educational website PagalGuy.com.</li>
+                <li>Worked across WordPress, Elementor, Node.js and Python stacks.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stop">
+            <p class="when">Apr 2019 – Nov 2019</p>
+            <div>
+              <h3>Assistant Manager <span>· Crushaders Tech · On-site, Bhubaneswar</span></h3>
+              <ul>
+                <li>Worked with CMS platforms (WordPress, Drupal) and eCommerce (WooCommerce, Magento, Shopify).</li>
+                <li>Mentored the team on Ionic, Angular, JavaScript and Ajax.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stop">
+            <p class="when">Feb 2017 – Apr 2018</p>
+            <div>
+              <h3>PHP Web Developer <span>· Maastrix Solutions · On-site, Bhubaneswar</span></h3>
+              <ul>
+                <li>Built a virtual classroom from scratch with Node.js, WebRTC and Socket.IO.</li>
+                <li>Maintained and developed PHP applications with Phalcon PHP.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="stop">
+            <p class="when">2008 – 2017</p>
+            <div>
+              <h3>Early career</h3>
+              <ul>
+                <li><strong>Senior Software Engineer, Afterlife Technologies</strong> (2012–2017): gathered requirements from clients and led a small team building web and mobile apps.</li>
+                <li><strong>Software Engineer, Ajatus</strong> (2012–2014): mentored teams in PHP, HTML, CSS and jQuery.</li>
+                <li><strong>Software Engineer, Afterlife Technologies</strong> (2008–2012): led a team of 3 on Joomla CMS projects and handled client communication.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section tint">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <p class="intro">Grouped by the line they run on.</p>
+        <div class="skills">
+          <div class="group"><h3><i class="sw blue"></i>Backend</h3>
+            <ul class="tags"><li>PHP 7+</li><li>Laravel 10+</li><li>Python 3+</li><li>FastAPI</li><li>Django 5</li><li>Node.js 18+</li><li>Express.js</li><li>Nest.js</li><li>C# 10+</li><li>REST</li><li>GraphQL</li><li>RabbitMQ</li><li>Keycloak</li></ul></div>
+          <div class="group"><h3><i class="sw red"></i>Front end</h3>
+            <ul class="tags"><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Angular</li><li>Material UI</li><li>Vite</li><li>Playwright</li><li>HTML5</li><li>CSS3</li><li>WebRTC</li></ul></div>
+          <div class="group"><h3><i class="sw amber"></i>AI</h3>
+            <ul class="tags"><li>Claude Code</li><li>Codex</li><li>Orca</li><li>Ollama</li><li>Streamlit</li><li>AI workflows in apps</li></ul></div>
+          <div class="group"><h3><i class="sw ink"></i>Data</h3>
+            <ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>MariaDB</li><li>MongoDB</li><li>SQLite</li><li>DynamoDB</li></ul></div>
+          <div class="group"><h3><i class="sw ink"></i>Cloud and DevOps</h3>
+            <ul class="tags"><li>Lambda</li><li>S3</li><li>EC2</li><li>RDS</li><li>EKS</li><li>ECS</li><li>ECR</li><li>Fargate</li><li>Kinesis</li><li>SNS</li><li>SQS</li><li>Secrets Manager</li><li>Systems Manager</li><li>CloudTrail</li><li>Docker</li><li>Podman</li><li>LocalStack</li><li>Prometheus</li><li>Grafana</li><li>DigitalOcean</li><li>Ubuntu</li><li>Rocky Linux</li></ul></div>
+          <div class="group"><h3><i class="sw ink"></i>Practices and tools</h3>
+            <ul class="tags"><li>SOLID</li><li>DRY</li><li>YAGNI</li><li>KISS</li><li>OOP</li><li>Clean Architecture</li><li>Code reviews</li><li>Git</li><li>Postman</li><li>Jira</li><li>Confluence</li><li>Stripe</li><li>PayPal</li><li>CleverBridge</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <div class="head">
+          <h2>AI-assisted projects</h2>
+          <a class="more" href="https://github.com/bimalendu" rel="noopener">All on GitHub</a>
+        </div>
+        <p class="intro">Built with AI pair programming: browser games, a React app and a suite of WordPress plugins.</p>
+        <ol class="rows">
+          <li class="row">
+            <p class="metric"><strong>Offline</strong><span>installable on phones and desktops</span></p>
+            <div class="row-body">
+              <h3><a href="https://bimalendu.github.io/iron-bastion/" rel="noopener">Iron Bastion</a></h3>
+              <p>A retro top-down tank arcade game, installable as an offline progressive web app.</p>
+              <ul class="tags"><li>Phaser 3</li><li>Vite</li><li>TypeScript</li><li>PWA</li></ul>
+            </div>
+            <p class="row-links"><a href="https://bimalendu.github.io/iron-bastion/" rel="noopener">Play it</a></p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>4 targets</strong><span>local, FTP, SFTP and AWS S3 backups</span></p>
+            <div class="row-body">
+              <h3><a href="https://github.com/bimalendu/backup-guru" rel="noopener">BackupGuru</a></h3>
+              <p>A WordPress plugin that backs up themes, plugins, database and media, and stores them on Amazon S3, FTP, SFTP or the local server.</p>
+              <ul class="tags"><li>PHP</li><li>WordPress</li><li>AWS S3</li></ul>
+            </div>
+            <p class="row-links"><a href="https://github.com/bimalendu/backup-guru" rel="noopener">Repo</a><br><span class="side-note">With Manas Ranjan</span></p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>4 formats</strong><span>photo and video galleries, carousels, slideshows</span></p>
+            <div class="row-body">
+              <h3>MediaGuru</h3>
+              <p>A WordPress plugin that makes it easy to add a photo gallery, carousel, slideshow or video gallery.</p>
+              <ul class="tags"><li>PHP</li><li>WordPress</li></ul>
+            </div>
+            <p class="row-side">In progress, since Dec 2026<br>With Manas Ranjan</p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>Theme builder</strong><span>that makes WordPress themes simple for beginners</span></p>
+            <div class="row-body">
+              <h3>ThemeGuru</h3>
+              <p>A WordPress theme builder plugin that simplifies working with themes for beginners.</p>
+              <ul class="tags"><li>PHP</li><li>WordPress</li></ul>
+            </div>
+            <p class="row-side">In progress, since Dec 2026<br>With Manas Ranjan</p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>SPA</strong><span>in React and TypeScript</span></p>
+            <div class="row-body">
+              <h3><a href="https://bimalendu.github.io/horo/" rel="noopener">Vedic Horoscope</a></h3>
+              <p>A single page application for Vedic horoscopes.</p>
+              <ul class="tags"><li>React</li><li>TypeScript</li></ul>
+            </div>
+            <p class="row-links"><a href="https://bimalendu.github.io/horo/" rel="noopener">Open it</a></p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>Turn-based</strong><span>strategy, region by region</span></p>
+            <div class="row-body">
+              <h3><a href="https://bimalendu.github.io/wildkeepers/" rel="noopener">Wildkeepers</a></h3>
+              <p>An ecosystem-activism strategy game: lead campaigns to restore ecosystems, from the most urgent problem down to individual sites and species.</p>
+              <ul class="tags"><li>Strategy</li><li>Browser game</li></ul>
+            </div>
+            <p class="row-links"><a href="https://bimalendu.github.io/wildkeepers/" rel="noopener">Play it</a></p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>2D</strong><span>run-and-gun in the browser</span></p>
+            <div class="row-body">
+              <h3><a href="https://bimalendu.github.io/epoch-strike/" rel="noopener">Epoch Strike</a></h3>
+              <p>A single-player 2D run-and-gun game.</p>
+              <ul class="tags"><li>Browser game</li></ul>
+            </div>
+            <p class="row-links"><a href="https://bimalendu.github.io/epoch-strike/" rel="noopener">Play it</a></p>
+          </li>
+          <li class="row">
+            <p class="metric"><strong>Remake</strong><span>in plain JavaScript and HTML</span></p>
+            <div class="row-body">
+              <h3><a href="https://bimalendu.github.io/dangerous-dave/" rel="noopener">Dangerous Dave</a></h3>
+              <p>A reimagined version of Dangerous Dave.</p>
+              <ul class="tags"><li>JavaScript</li><li>HTML</li></ul>
+            </div>
+            <p class="row-links"><a href="https://bimalendu.github.io/dangerous-dave/" rel="noopener">Play it</a></p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section tint">
+      <div class="wrap">
+        <h2>Education and certifications</h2>
+        <div class="edu">
+          <div>
+            <h3>B.Tech in Computer Science</h3>
+            <p>Biju Patnaik University of Technology, Odisha · 2004–2008</p>
+            <h3>Microsoft Certified Professional</h3>
+            <ul class="plain">
+              <li>Programming in HTML5 with JavaScript and CSS3</li>
+              <li>Foundational C# with Microsoft</li>
+            </ul>
+            <h3>DataCamp</h3>
+            <ul class="plain">
+              <li>Understanding Machine Learning</li>
+              <li>Understanding Data Science</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Dometrain</h3>
+            <ul class="plain">
+              <li>Deep Dive: Claude Code</li>
+              <li>Getting Started with Claude Code</li>
+              <li>SOLID Principles for C# Developers</li>
+              <li>Deep Dive: C#</li>
+              <li>Getting Started: C#</li>
+              <li>Getting Started: AWS Services for C# Developers</li>
+              <li>Getting Started: Building .NET Applications on AWS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIRE / CONTACT -->
+    <section id="hire" class="hire" aria-label="For recruiters">
+      <div class="wrap hire-grid">
+        <div>
+          <h2>Hiring a backend, full stack or AI engineer?</h2>
+          <p>My resume, email and code are all here. I'd like to hear about the role.</p>
+          <p class="email-line">
+            <a id="email" href="mailto:bimalendu.behera@live.com">bimalendu.behera@live.com</a>
+            <button class="btn small outline" type="button" id="copy" data-copy="bimalendu.behera@live.com">Copy email</button>
+            <span class="copied" id="copied" role="status" aria-live="polite"></span>
+          </p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="mailto:bimalendu.behera@live.com">Email me</a>
+          <a class="btn outline" href="assets/Bimalendu-Behera-Resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="mailto:bimalendu.behera@live.com">Email</a></li>
+            <li><a href="https://github.com/bimalendu" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/bimalendu-behera-a83b073a7/" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Roles</h2>
+          <ul>
+            <li><a href="#role-backend">Backend Engineer</a></li>
+            <li><a href="#role-fullstack">Full Stack Engineer</a></li>
+            <li><a href="#role-ai">AI Engineer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Site</h2>
+          <ul>
+            <li><a href="#work">Proof of work</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">© <span id="year">2026</span> Bimalendu Behera. Hand-built in HTML, CSS and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
 </html>
